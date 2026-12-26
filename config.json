@@ -1,0 +1,10 @@
+{
+  "productName": "ClineExit",
+  "demandId": 77,
+  "proPriceUsd": 15,
+  "currency": "USD",
+  "checkoutUrl": "",
+  "unlockPrefix": "CLINE-PRO-",
+  "cutoffDate": "2027-01-15",
+  "proZipName": "clineexit-pro-offline-v1.zip"
+}
